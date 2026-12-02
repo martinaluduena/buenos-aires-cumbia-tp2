@@ -269,8 +269,6 @@ footer a[href^="https"] {
   color: #EFB42A;
 }
 
-
-/* ===== PARTE 2: tienda, compra y pedidos ===== */
 a.boton { display: inline-block; text-decoration: none; }
 
 #menu-check,
@@ -284,7 +282,7 @@ a.boton { display: inline-block; text-decoration: none; }
   gap: 1.5rem;
 }
 
-.card {
+.entrada {
   flex: 1 1 calc(33.333% - 1.5rem);
   display: flex;
   flex-direction: column;
@@ -294,11 +292,11 @@ a.boton { display: inline-block; text-decoration: none; }
   border-radius: 0.5rem;
 }
 
-.card.destacada { background-color: #EFB42A; }
+.entrada.vip { background-color: #EFB42A; }
 
-.card h3 { margin-top: 0; }
+.entrada h3 { margin-top: 0; }
 
-.card .boton { margin-top: auto; text-align: center; }
+.entrada .boton { margin-top: auto; text-align: center; }
 
 .precio { font-size: 1.6rem; font-weight: bold; }
 
@@ -346,17 +344,17 @@ tfoot td { font-weight: bold; background-color: #EED39C; }
   font-size: 0.9rem;
 }
 
-/* ===== MEDIA QUERIES ===== */
 
-/* Tablet */
+
+/* TABLET */
 @media (max-width: 991px) {
   .logo-grande { width: 22rem; }
-  .card { flex-basis: calc(50% - 1.5rem); }
+  .entrada { flex-basis: calc(50% - 1.5rem); }
   .datos li { flex-basis: calc(50% - 1rem); }
   .dos-columnas { gap: 1.5rem; }
 }
 
-/* Celular */
+/* CELU */
 @media (max-width: 767px) {
   body { font-size: 1rem; }
 
@@ -390,14 +388,14 @@ tfoot td { font-weight: bold; background-color: #EED39C; }
 
   iframe { height: 18rem; }
 
-  .card,
+  .entrada,
   .datos li,
   .grilla p { flex-basis: 100%; }
 
   .acciones .boton { flex: 1 1 100%; text-align: center; }
 }
 
-/* Campos del formulario de a dos por fila */
+
 .campos {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -413,7 +411,7 @@ tfoot td { font-weight: bold; background-color: #EED39C; }
   .campos { grid-template-columns: 1fr; }
 }
 
-/* Separación entre rectángulos (campos, botones, tarjetas) */
+
 .campo label { margin-top: 0; }
 
 input,
