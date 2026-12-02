@@ -396,3 +396,31 @@ tfoot td { font-weight: bold; background-color: #EED39C; }
 
   .acciones .boton { flex: 1 1 100%; text-align: center; }
 }
+
+/* Campos del formulario de a dos por fila */
+.campos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem 2rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 767px) {
+  .campos { grid-template-columns: 1fr; }
+}
+
+/* Separación entre rectángulos (campos, botones, tarjetas) */
+.campo label { margin-top: 0; }
+
+input,
+textarea { margin-top: 0.4rem; }
+
+input[type="radio"] { margin-top: 0; }
+
+.opcion { margin-top: 0.8rem; }
+
+.acciones { gap: 1.25rem; }
